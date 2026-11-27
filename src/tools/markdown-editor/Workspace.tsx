@@ -43,7 +43,7 @@ function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) 
 
 const SAMPLE_MARKDOWN_DOC = `# Product Launch Checklist
 
-Welcome to **IJM Release 3**. Everything processes *locally* in your browser.
+Welcome to **Release 3**. Everything processes *locally* in your browser.
 
 ## Key Capabilities
 
@@ -63,7 +63,7 @@ SELECT id, name FROM tools WHERE status = 'tested';
 function MarkdownSuiteTool({ mode }: { mode: "md-to-html" | "html-to-md" | "editor" }) {
   const [input, setInput] = useState(() =>
     mode === "html-to-md"
-      ? `<h1>Release Notes</h1>\n<p>Built for <strong>fast local</strong> execution with <a href="https://ijm.app">IJM</a>.</p>\n<ul>\n  <li>Instant HTML to Markdown</li>\n  <li>Clean table conversion</li>\n</ul>`
+      ? `<h1>Release Notes</h1>\n<p>Built for <strong>fast local</strong> execution with <a href="https://example.com">WebTools</a>.</p>\n<ul>\n  <li>Instant HTML to Markdown</li>\n  <li>Clean table conversion</li>\n</ul>`
       : SAMPLE_MARKDOWN_DOC,
   );
   const [wrapFullDoc, setWrapFullDoc] = useState(false);

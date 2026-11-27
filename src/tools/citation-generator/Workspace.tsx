@@ -54,7 +54,7 @@ function CitationGeneratorTool() {
   const [issue, setIssue] = useState("4");
   const [pages, setPages] = useState("210-228");
   const [doi, setDoi] = useState("10.1145/3600000.3600123");
-  const [url, setUrl] = useState("https://ijm.app/research/local-web-processing");
+  const [url, setUrl] = useState("https://example.com/research/local-web-processing");
   const [savedList, setSavedList] = useState<string[]>([]);
 
   const citation = generateFormattedCitation({

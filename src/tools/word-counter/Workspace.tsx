@@ -1,4 +1,4 @@
-﻿import { Check, Copy, Trash2 } from "lucide-react";
+import { Check, Copy, Trash2 } from "lucide-react";
 
 import { useState } from "react";
 
@@ -12,7 +12,7 @@ import { analyzeTextCounts } from "@/lib/release1-tools";
 
 export function WordCounterWorkspace() {
   const [text, setText] = useState(
-    "IJM processes documents, spreadsheets, and text directly in your browser. Because every tool runs locally on your device, your drafts and sensitive notes never touch an external server.\n\nPaste or type your article, essay, or social post here to see instant word counts, character counts, reading time estimates, and top recurring keywords.",
+    "This application processes documents, spreadsheets, and text directly in your browser. Because every tool runs locally on your device, your drafts and sensitive notes never touch an external server.\n\nPaste or type your article, essay, or social post here to see instant word counts, character counts, reading time estimates, and top recurring keywords.",
   );
   const [copied, setCopied] = useState(false);
   const stats = analyzeTextCounts(text);
